@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanPOS — Aplikasi Kasir Laundry Terbaik di Indonesia</title>
+  <meta name="description" content="Kelola order, pantau keuangan, dan kirim notifikasi WhatsApp otomatis ke pelanggan. CleanPOS bikin usaha laundry kamu lebih rapi dan profesional." />
+  <link rel="icon" href="../favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───────────────────────── NAVBAR ───────────────────────── -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <img src="../Black_1.svg" alt="CleanPOS" class="logo-light" />
+        <img src="../White_1.svg" alt="CleanPOS" class="logo-dark" />
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-daftar">Cara Daftar</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="navbar__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="https://cleanpos-laundry.vercel.app/" target="_blank" class="btn btn--primary btn--sm">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          Buka Aplikasi
+        </a>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ───────────────────────── HERO ───────────────────────── -->
+  <section class="hero">
+    <div class="hero__blobs">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="badge">Paket Basic Gratis 14 Hari &bull; Tanpa Kartu Kredit</div>
+        <h1 class="hero__headline">Laundry-mu Makin Rapi,<br /><span class="highlight">Order Tak Pernah Terlewat</span></h1>
+        <p class="hero__sub">CleanPOS bantu kamu catat setiap order, pantau keuangan harian, dan kirim notifikasi WhatsApp otomatis ke pelanggan — semua dari satu aplikasi.</p>
+        <div class="hero__cta">
+          <a href="https://cleanpos-laundry.vercel.app/" target="_blank" class="btn btn--primary btn--lg">Coba Gratis 14 Hari</a>
+          <a href="#fitur" class="btn btn--ghost btn--lg">Lihat Fitur</a>
+        </div>
+        <p class="hero__note">Tidak perlu kartu kredit &bull; Bisa langsung pakai hari ini</p>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__person-wrap">
+
+          <!-- Image + glow stage — mask applied here only, so float cards remain unmasked -->
+          <div class="hero__person-stage">
+<div class="hero__person-glow"></div>
+            <!-- Person image — drop a PNG with transparent bg into images/hero-person.png -->
+            <img src="images/hero-person.png" alt="Pemilik laundry menggunakan CleanPOS" class="hero__person" />
+          </div>
+
+          <!-- Floating UI card 1 — Order aktif (top left) -->
+          <div class="float-card float-card--1">
+            <div class="float-card__icon float-card__icon--green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <div class="float-card__body">
+              <p class="float-card__label">Order Aktif</p>
+              <p class="float-card__value">24 Order</p>
+            </div>
+            <div class="float-card__badge float-card__badge--green">Live</div>
+          </div>
+
+          <!-- Floating UI card 2 — Pemasukan hari ini (bottom left) -->
+          <div class="float-card float-card--2">
+            <div class="float-card__icon float-card__icon--lime">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="float-card__body">
+              <p class="float-card__label">Pemasukan Hari Ini</p>
+              <p class="float-card__value">Rp 485.000</p>
+            </div>
+            <span class="float-card__trend">↑ 12%</span>
+          </div>
+
+          <!-- Floating UI card 3 — WA notification (right) -->
+          <div class="float-card float-card--3">
+            <div class="float-card__icon float-card__icon--wa">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div class="float-card__body">
+              <p class="float-card__label">Notifikasi Terkirim</p>
+              <p class="float-card__value float-card__value--sm">"Laundry kamu siap diambil!"</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── TRUST BAR ───────────────────────── -->
+  <section class="trust-bar">
+    <div class="container trust-bar__inner">
+      <span class="trust-bar__label">Dibuat untuk Laundry Indonesia</span>
+      <div class="trust-bar__items">
+        <div class="trust-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Data Aman di Cloud</span>
+        </div>
+        <div class="trust-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>Notifikasi WhatsApp</span>
+        </div>
+        <div class="trust-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <span>Tanpa Kartu Kredit</span>
+        </div>
+        <div class="trust-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Bahasa Indonesia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── PROBLEM / SOLUTION ───────────────────────── -->
+  <section class="problems" id="masalah">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Kenapa CleanPOS?</p>
+        <h2>Masalah yang Sering Dialami<br />Pemilik Laundry</h2>
+      </div>
+      <div class="problems__grid">
+
+        <div class="problem-card">
+          <div class="problem-card__before">
+            <div class="problem-icon problem-icon--red">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div>
+              <p class="problem-card__tag problem-card__tag--before">Tanpa CleanPOS</p>
+              <h3>Order menumpuk, pelanggan marah</h3>
+              <p>Catat order manual di buku atau chat WA, gampang hilang atau tertukar. Pelanggan kecewa karena laundry-nya terlupa.</p>
+            </div>
+          </div>
+          <div class="problem-card__arrow">→</div>
+          <div class="problem-card__after">
+            <div class="problem-icon problem-icon--green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <p class="problem-card__tag problem-card__tag--after">Dengan CleanPOS</p>
+              <h3>Semua order tercatat rapi & terlacak</h3>
+              <p>Setiap order masuk langsung tercatat, bisa dilacak statusnya, dan pelanggan otomatis dapat notifikasi WA saat laundry siap.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="problem-card">
+          <div class="problem-card__before">
+            <div class="problem-icon problem-icon--red">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <p class="problem-card__tag problem-card__tag--before">Tanpa CleanPOS</p>
+              <h3>Tidak tahu untung atau rugi</h3>
+              <p>Uang masuk keluar tidak tercatat. Pengeluaran karyawan, listrik, dan sabun dicampur aduk. Akhir bulan bingung ke mana uangnya.</p>
+            </div>
+          </div>
+          <div class="problem-card__arrow">→</div>
+          <div class="problem-card__after">
+            <div class="problem-icon problem-icon--green">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <p class="problem-card__tag problem-card__tag--after">Dengan CleanPOS</p>
+              <h3>Laporan keuangan real-time</h3>
+              <p>Pemasukan dan pengeluaran tercatat otomatis. Lihat laporan harian, mingguan, dan bulanan kapan saja langsung dari HP.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FEATURES ───────────────────────── -->
+  <section class="features" id="fitur">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Fitur Unggulan</p>
+        <h2>Satu Aplikasi untuk Semua<br />Kebutuhan Laundry-mu</h2>
+      </div>
+
+      <div class="features__list">
+
+        <div class="feature-item feature-item--left">
+          <div class="feature-item__text">
+            <div class="feature-number">01</div>
+            <h3>Kelola Order dengan Mudah</h3>
+            <p>Terima order baru, atur status (Proses, Selesai, Diambil), dan lihat semua order aktif dalam satu tampilan. Tidak ada lagi order yang terlupa.</p>
+            <ul class="feature-list">
+              <li>Order Regular, Express &amp; Same-day</li>
+              <li>Harga otomatis berdasarkan berat</li>
+              <li>Cetak struk &amp; label langsung dari app</li>
+            </ul>
+          </div>
+          <div class="feature-item__visual">
+            <div class="screenshot-frame">
+              <img src="images/feature-orders.png" alt="Manajemen Order CleanPOS" class="feature-screenshot" />
+              <div class="screenshot-placeholder">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <span>Screenshot Order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-item feature-item--right">
+          <div class="feature-item__visual">
+            <div class="screenshot-frame">
+              <img src="images/feature-finance.png" alt="Laporan Keuangan CleanPOS" class="feature-screenshot" />
+              <div class="screenshot-placeholder">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                <span>Screenshot Keuangan</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item__text">
+            <div class="feature-number">02</div>
+            <h3>Laporan Keuangan Otomatis</h3>
+            <p>Semua transaksi masuk ke laporan secara otomatis. Lihat pemasukan vs pengeluaran, lacak kas harian, dan catat semua biaya operasional.</p>
+            <ul class="feature-list">
+              <li>Laporan harian, mingguan &amp; bulanan</li>
+              <li>Catat pengeluaran per kategori</li>
+              <li>Rekap per metode pembayaran (Cash, QRIS, Transfer)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature-item feature-item--left">
+          <div class="feature-item__text">
+            <div class="feature-number">03</div>
+            <h3>Notifikasi WhatsApp Otomatis</h3>
+            <p>Kirim pesan status order ke pelanggan langsung dari aplikasi. Tidak perlu ketik satu-satu — tinggal klik, pesan terkirim.</p>
+            <ul class="feature-list">
+              <li>Template pesan siap pakai</li>
+              <li>Variabel nama &amp; detail order otomatis terisi</li>
+              <li>Kirim saat order selesai atau siap diambil</li>
+            </ul>
+          </div>
+          <div class="feature-item__visual">
+            <div class="screenshot-frame">
+              <img src="images/feature-whatsapp.png" alt="Notifikasi WhatsApp CleanPOS" class="feature-screenshot" />
+              <div class="screenshot-placeholder">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>Screenshot WhatsApp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-item feature-item--right">
+          <div class="feature-item__visual">
+            <div class="screenshot-frame">
+              <img src="images/feature-staff.png" alt="Manajemen Karyawan CleanPOS" class="feature-screenshot" />
+              <div class="screenshot-placeholder">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>Screenshot Karyawan</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item__text">
+            <div class="feature-number">04</div>
+            <h3>Kelola Karyawan &amp; Multi-Outlet</h3>
+            <p>Atur jam masuk karyawan, pantau performa, dan beri akses sesuai peran. Punya lebih dari satu cabang? Semua bisa dikelola dari satu akun.</p>
+            <ul class="feature-list">
+              <li>Absensi dengan PIN</li>
+              <li>Akses berbeda untuk Owner &amp; Karyawan</li>
+              <li>Support hingga 20 outlet dalam satu akun</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── HOW IT WORKS ───────────────────────── -->
+  <section class="how-it-works" id="cara-daftar">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Cara Mulai</p>
+        <h2>3 Langkah Mudah untuk<br />Mulai Pakai CleanPOS</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__number">1</div>
+          <div class="step__content">
+            <h3>Daftar Akun</h3>
+            <p>Buat akun gratis dalam hitungan menit. Tidak perlu kartu kredit, langsung bisa dipakai.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">2</div>
+          <div class="step__content">
+            <h3>Atur Toko Kamu</h3>
+            <p>Masukkan nama toko, harga layanan, dan tambah karyawan. Setup awal selesai kurang dari 10 menit.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">3</div>
+          <div class="step__content">
+            <h3>Mulai Terima Order</h3>
+            <p>Langsung catat order pertama, kirim notifikasi ke pelanggan, dan pantau keuangan harianmu.</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-it-works__cta">
+        <a href="https://cleanpos-laundry.vercel.app/" target="_blank" class="btn btn--primary btn--lg">Mulai Sekarang — Gratis 14 Hari</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── PRICING ───────────────────────── -->
+  <section class="pricing" id="harga">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Harga</p>
+        <h2>Pilih Paket Sesuai<br />Jumlah Outlet Laundry-mu</h2>
+        <p class="section-sub">Semua fitur tersedia di setiap paket. Perbedaannya hanya pada jumlah outlet yang bisa kamu kelola.</p>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <p class="pricing-card__name">Basic</p>
+            <div class="pricing-card__price">
+              <span class="price-amount">Rp 30.000</span>
+              <span class="price-period">/bulan</span>
+            </div>
+            <p class="pricing-card__desc">Untuk laundry satu cabang yang baru mulai go digital.</p>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> <strong>1 Outlet</strong></li>
+            <li><span class="check">✓</span> Manajemen Order Lengkap</li>
+            <li><span class="check">✓</span> Laporan Keuangan</li>
+            <li><span class="check">✓</span> Notifikasi WhatsApp</li>
+            <li><span class="check">✓</span> Manajemen Karyawan</li>
+            <li><span class="check">✓</span> Cetak Struk &amp; Label</li>
+            <li><span class="check">✓</span> Manajemen Promosi</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-card__badge">Paling Populer</div>
+          <div class="pricing-card__header">
+            <p class="pricing-card__name">Elite</p>
+            <div class="pricing-card__price">
+              <span class="price-amount">Rp 50.000</span>
+              <span class="price-period">/bulan</span>
+            </div>
+            <p class="pricing-card__desc">Untuk laundry yang punya beberapa cabang dan ingin kelola semuanya dalam satu akun.</p>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> <strong>Hingga 5 Outlet</strong></li>
+            <li><span class="check">✓</span> Manajemen Order Lengkap</li>
+            <li><span class="check">✓</span> Laporan Keuangan</li>
+            <li><span class="check">✓</span> Notifikasi WhatsApp</li>
+            <li><span class="check">✓</span> Manajemen Karyawan</li>
+            <li><span class="check">✓</span> Cetak Struk &amp; Label</li>
+            <li><span class="check">✓</span> Manajemen Promosi</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <p class="pricing-card__name">Enterprise</p>
+            <div class="pricing-card__price">
+              <span class="price-amount">Rp 90.000</span>
+              <span class="price-period">/bulan</span>
+            </div>
+            <p class="pricing-card__desc">Untuk jaringan laundry franchise dengan banyak cabang yang perlu kontrol penuh.</p>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> <strong>Hingga 20 Outlet</strong></li>
+            <li><span class="check">✓</span> Manajemen Order Lengkap</li>
+            <li><span class="check">✓</span> Laporan Keuangan</li>
+            <li><span class="check">✓</span> Notifikasi WhatsApp</li>
+            <li><span class="check">✓</span> Manajemen Karyawan</li>
+            <li><span class="check">✓</span> Cetak Struk &amp; Label</li>
+            <li><span class="check">✓</span> Manajemen Promosi</li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="pricing__cta">
+        <a href="https://cleanpos-laundry.vercel.app/" target="_blank" class="btn btn--accent btn--lg">Mulai dengan Paket Basic — Gratis 14 Hari</a>
+        <p class="pricing__cta-note">Atau pilih paket Elite / Enterprise langsung di app setelah daftar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FAQ ───────────────────────── -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">FAQ</p>
+        <h2>Pertanyaan yang Sering Ditanyakan</h2>
+      </div>
+      <div class="faq__list">
+
+        <details class="faq-item">
+          <summary>Apakah CleanPOS benar-benar gratis di awal?</summary>
+          <p>Ya. Paket Basic bisa dicoba gratis selama 14 hari penuh tanpa biaya dan tanpa kartu kredit. Setelah 14 hari, kamu bisa melanjutkan dengan berlangganan atau berhenti kapan saja.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apa yang terjadi setelah masa uji coba 14 hari habis?</summary>
+          <p>Setelah 14 hari, kamu perlu memilih salah satu paket berbayar untuk melanjutkan. Data dan pengaturan yang sudah kamu buat tidak akan hilang.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah CleanPOS bisa dipakai tanpa internet?</summary>
+          <p>CleanPOS adalah aplikasi berbasis cloud, sehingga membutuhkan koneksi internet untuk beroperasi. Ini memastikan data kamu selalu tersinkron dan aman di server kami.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah data laundry saya aman?</summary>
+          <p>Ya. Semua data disimpan di cloud dengan enkripsi dan dibackup secara otomatis. Kamu tidak perlu khawatir data hilang karena HP rusak atau hilang.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisakah saya mengelola lebih dari satu cabang?</summary>
+          <p>Bisa. Paket Elite mendukung hingga 5 outlet, dan paket Enterprise mendukung hingga 20 outlet — semua dikelola dari satu akun yang sama.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah CleanPOS bisa dipakai di HP Android dan iPhone?</summary>
+          <p>CleanPOS adalah aplikasi web yang bisa diakses dari browser di HP manapun, baik Android maupun iPhone. Tampilan sudah dioptimalkan untuk layar mobile.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bagaimana cara menghubungi support jika ada masalah?</summary>
+          <p>Kamu bisa menghubungi tim kami melalui WhatsApp atau email. Pengguna paket Enterprise mendapatkan prioritas support dengan waktu respons lebih cepat.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FINAL CTA ───────────────────────── -->
+  <section class="final-cta">
+    <div class="container final-cta__inner">
+      <h2>Siap Buat Laundry-mu<br />Lebih Rapi &amp; Profesional?</h2>
+      <p>Bergabung sekarang dan rasakan perbedaannya dalam 14 hari — gratis.</p>
+      <a href="https://cleanpos-laundry.vercel.app/" target="_blank" class="btn btn--accent btn--lg">Coba Gratis Sekarang</a>
+      <p class="final-cta__note">Tidak perlu kartu kredit &bull; Bisa langsung pakai hari ini</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FOOTER ───────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../White_1.svg" alt="CleanPOS" class="footer__logo" />
+        <p>Aplikasi kasir dan manajemen laundry terbaik untuk usaha laundry di Indonesia.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <p class="footer__col-title">Produk</p>
+          <a href="#fitur">Fitur</a>
+          <a href="#harga">Harga</a>
+          <a href="#cara-daftar">Cara Daftar</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Bantuan</p>
+          <a href="#faq">FAQ</a>
+          <a href="https://cleanpos-laundry.vercel.app/" target="_blank">Masuk ke App</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 CleanPOS. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
